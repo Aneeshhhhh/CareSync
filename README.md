@@ -3,7 +3,7 @@
 **CareSync** is an AI-powered voice assistant designed to provide proactive, hands-free medical decision support for caregivers. By combining conversational AI with real-world situational awareness, CareSync helps bridge the gap between noticing a symptom and taking life-saving action.
 
 > [!IMPORTANT]
-> **Hackathon MVP Status:** This project is currently in its **Minimum Viable Product (MVP)** stage, strictly adhering to the **20% completion limit** as per the hackathon rulebook. It is a proof-of-concept focused on demonstrating core AI voice analysis and emergency response automation, developed as an entry for the [Hackathon Name/Event].
+> **Hackathon MVP Status:** This project is currently in its **Minimum Viable Product (MVP)** stage, strictly adhering to the **20% completion limit** as per the hackathon rulebook. It is a proof-of-concept focused on core AI voice analysis and emergency response automation.
 
 ---
 
